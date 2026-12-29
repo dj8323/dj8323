@@ -13,9 +13,12 @@
   <a href="https://www.linkedin.com/in/dj8323/">LinkedIn ↗</a>
 </p>
 
+<img align="right" width="45%" alt="Code editor showing Dhananjay.java, with messages flowing from Kafka through Spring Boot to an AI agent" src="./about-me.svg">
+
 ## 🚀 About Me
 
-- 👨‍💻 **Technical Team Lead** at [Telemune](https://www.linkedin.com/company/765844/), Delhi, India
+- 👨‍💻 **Technical Team Lead** at [Telemune](https://www.linkedin.com/company/765844/)
+- 🏢 Working from the office in **Mohali, India**
 - ☕ **7 years** of building scalable backend systems in Java
 - 🏗️ I design **Spring Boot microservices** and event-driven systems with **Apache Kafka**
 - 🤖 Now bringing **Generative AI** to enterprise Java: LLM apps, RAG pipelines, AI agents and MCP servers
@@ -26,7 +29,7 @@
 <a name="experience"></a>
 ## 💼 Experience
 
-### Telemune · Delhi, India
+### Telemune
 
 **Technical Team Lead** · Oct 2025 – Present
 
