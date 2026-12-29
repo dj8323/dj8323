@@ -15,7 +15,7 @@
 
 ## 🚀 About Me
 
-<img align="right" width="45%" alt="Code editor showing Dhananjay.java, with messages flowing from Kafka through Spring Boot to an AI agent" src="./about-me.svg">
+<img align="right" width="45%" alt="Animated drawing of a man writing code at his computer" src="./about-me.svg">
 
 - 👨‍💻 **Technical Team Lead** at [Telemune](https://www.linkedin.com/company/765844/)
 - 🏢 Working from the office in **Mohali, India**
